@@ -1,0 +1,170 @@
+:root {
+  color-scheme: dark;
+  --page-bg: #292929;
+  --card-bg: #fff;
+  --text: #242424;
+  --muted: #686868;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: #f7f7f7;
+  font-family: console, monospace, sans-serif;}
+
+.navbar {
+  padding: .8rem 0;
+  background: #000;
+}
+
+.nav-brand,
+.nav-link {
+  border: 1px solid #444;
+  border-radius: .5rem;
+  color: #fff;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+
+.nav-brand {
+  padding: .55rem .9rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.nav-link {
+  padding: .5rem .75rem;
+  font-size: .9rem;
+}
+
+.nav-brand:hover,
+.nav-link:hover,
+.nav-brand:focus-visible,
+.nav-link:focus-visible {
+  border-color: #bda5ef;
+  background: #29213b;
+  color: #fff;
+}
+
+.eyebrow {
+  color: #c3afea;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  max-height: 430px;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.about-copy {
+  max-width: 42rem;
+  color: #d0d0d0;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.card {
+  height: 100%;
+  padding: 1.6rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--card-bg);
+  color: var(--text);
+  box-shadow: 0 .5rem 1.5rem rgb(0 0 0 / 12%);
+  transition: box-shadow .25s ease, transform .25s ease;
+}
+
+.card-search-match {
+  outline: 3px solid #bda5ef;
+  box-shadow: 0 .75rem 2rem rgb(189 165 239 / 35%);
+}
+
+.section-row {
+  scroll-margin-top: 6rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-row:target > .col-12 .card {
+  box-shadow: 0 0 0 3px #bda5ef, 0 1rem 2.5rem rgb(189 165 239 / 35%);
+  transform: translateY(-3px);
+}
+
+.card h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 750;
+}
+
+.card p,
+.card li,
+.card address {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.card p:last-child,
+.card ul:last-child {
+  margin-bottom: 0;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+}
+
+.card li + li {
+  margin-top: .35rem;
+}
+
+.tag {
+  display: inline-block;
+  margin: .15rem .2rem .15rem 0;
+  padding: .35rem .7rem;
+  border-radius: 50rem;
+  background: #f0ebfa;
+  color: #6546ad;
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+.footer {
+  padding: 2rem 0;
+  color: #bdbdbd;
+  font-size: .9rem;
+}
+
+@media (max-width: 767.98px) {
+  .nav-links {
+    width: 100%;
+  }
+
+  .nav-link {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .profile-photo {
+    min-height: 280px;
+    max-height: 380px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-brand,
+  .nav-link,
+  .card {
+    transition: none;
+  }
+}
